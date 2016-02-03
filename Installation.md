@@ -1,5 +1,5 @@
 # From Source #
-Check the [[dependencies|Dependencies]] first. Do **NOT** download anything yourself, this done by `build.sh` below.
+Check the csg and tools [dependencies](https://github.com/votca/csg/wiki/Dependencies) first. Do **NOT** download anything yourself, this done by `build.sh` below.
 
 When installing for the first time, run the following commands in bash:
 ```
