@@ -1,5 +1,5 @@
 To compile the manual simply go to the source folder and type 
 
-   make installmanual
+   ``make installmanual``
 
 This will create a folder manual in your installation directory, where you can find the xtp_manual.pdf
