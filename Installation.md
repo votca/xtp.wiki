@@ -19,7 +19,32 @@ This commands will:
   * Make the build script executable
   * Run the build script to download all votca modules using git, it uses the development version, as xtp still undergoes extensive development and no release yet exists.
 
-If you want to use the Intel/MKL compiler/library 
+
+# Running the program
+
+To run the program, source the VOTCARC file, i.e. in bash
+```
+source ~/votca/bin/VOTCARC.bash
+```
+In csh
+```
+source ~/votca/bin/VOTCARC.csh
+```
+
+# Dependencies
+The following packages should be installed (Ubuntu)
+```
+git cmake g++ libboost-program-options-dev libboost-serialization-dev libboost-filesystem-dev libboost-timer-dev
+libexpat-dev libfftw3-dev libgsl0-dev gromacs-dev libsqlite3-dev txt2tags
+```
+
+# Compiling the manual
+To compile the manual you will need additionally (Ubuntu)
+```
+xfig inkscape gsfonts-X11 ghostscript texlive texlive-latex-extra texlive-humanities
+```
+
+#If you want to use the Intel/MKL compiler/library 
 
 ```
 set DIR WHEREINTELINSTALLATIONIS
