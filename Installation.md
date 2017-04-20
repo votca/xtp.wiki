@@ -8,7 +8,7 @@ mkdir -p ${prefix}/src
 cd ${prefix}/src
 wget https://raw.githubusercontent.com/votca/buildutil/master/build.sh
 chmod +x build.sh
-./build.sh --prefix ${prefix} --dev tools csg xtp
+./build.sh --prefix ${prefix} --dev tools csg moo ctp xtp
 ```
 Replace the _WHERE/TO/INSTALL/VOTCA_ with directory where you want to install votca, usually ${HOME}/votca is good choice.
 
