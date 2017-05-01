@@ -5,7 +5,7 @@ if compiled with float, some GWBSE calculations will speed up and memory usage w
 ###  Compile with double support 
 
 execute 
-``cmake -DGWBSE_DOUBLE=1 .``
+``cmake . -DGWBSE_DOUBLE=1 ``
 
  in the source folder.
 
