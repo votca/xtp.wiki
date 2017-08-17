@@ -1,4 +1,32 @@
 # From Source #
+
+## New installation ##
+
+```
+git clone --recursive https://github.com/votca/votca.git
+cd votca
+mkdir build
+cd build
+cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON ..
+make -j5
+```
+
+To get the newest version, run
+
+```
+cd votca
+git submodule foreach git pull
+```
+
+
+
+Using this code via docker:
+```
+docker pull votca/votca
+docker run -it votca/votca /bin/bash
+```
+## Old installation ##
+
 Check the csg and tools [dependencies](https://github.com/votca/csg/wiki/Dependencies) first. Do **NOT** download anything yourself, this done by `build.sh` below.
 
 When installing for the first time, run the following commands in bash:
