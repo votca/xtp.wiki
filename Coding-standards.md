@@ -18,4 +18,6 @@
 
 10. Use pointers sparingly and especially try not to pass them around objects. Prefer references
 
-11. Functions should not have more than one use
+11. Functions should not have more than one use. So use boolean arguments sparingly.
+
+12. Do not write code, which you may use in the future. Only write code you will use now. Write code, you need later, later. This avoids cluttering the codebase with unused "at some point we will need this functions". 
