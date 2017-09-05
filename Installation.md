@@ -15,6 +15,7 @@ To get the newest version, run
 
 ```
 cd votca
+git submodule foreach git checkout master
 git submodule foreach git pull
 ```
 
