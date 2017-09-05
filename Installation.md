@@ -5,9 +5,7 @@
 ```
 git clone --recursive https://github.com/votca/votca.git
 cd votca
-mkdir build
-cd build
-cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON ..
+cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON .
 make -j5
 ```
 
