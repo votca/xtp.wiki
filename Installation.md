@@ -1,7 +1,7 @@
 # From Source #
 
 ## New installation ##
-
+**This is bugged at the moment for installations for with mkl, use old version**
 ```
 git clone --recursive https://github.com/votca/votca.git
 cd votca
