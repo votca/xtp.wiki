@@ -11,6 +11,13 @@ cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON ..
 make -j4
 ```
 
+To change the installation directory to /PATH/TO/DIRECTORY
+
+```
+cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON -DCMAKE_INSTALL_PREFIX=/PATH/TO/DIRECTORY ..
+```
+
+
 To get the newest version, run
 
 ```
