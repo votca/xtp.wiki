@@ -70,7 +70,7 @@ source ~/votca/bin/VOTCARC.csh
 # Dependencies
 The following packages should be installed (Ubuntu)
 ```
-git cmake g++ libboost-program-options-dev libboost-serialization-dev libboost-filesystem-dev libboost-timer-dev libboost-dev libxc1 
+git cmake g++ libboost-program-options-dev libboost-serialization-dev libboost-filesystem-dev libboost-timer-dev libboost-dev libxc-dev
 libexpat-dev libfftw3-dev libgsl0-dev gromacs-dev libsqlite3-dev txt2tags
 ```
 
