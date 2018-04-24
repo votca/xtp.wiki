@@ -3,8 +3,8 @@
 ## New installation ##
 **This is bugged at the moment for installations for with mkl, use old version**
 ```
-git clone --recursive https://github.com/votca/votca.git
-cd votca
+git clone --recursive https://github.com/votca/votca.git SORUCEDIR
+cd SORUCEDIR
 mkdir build
 cd build
 cmake -DBUILD_CSGAPPS=ON -DBUILD_CTP=ON -DBUILD_XTP=ON ..
