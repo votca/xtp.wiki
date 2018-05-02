@@ -1,3 +1,9 @@
+The main developers guide can be found here
+
+[DEV GUIDE VOTCA](https://github.com/votca/votca/blob/master/DEVELOPERS_GUIDE.md)
+
+here are a couple of additional pointers:
+
 1. Do not comment out code, if you do not use it delete it.
 
 2. Variables should have clear and explicit names.
