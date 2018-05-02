@@ -10,7 +10,7 @@
 
 6. functions should have not more than 3 arguments. Otherwise create a class.
 
-7. Positions should be tools::vec, 3x3 matrices tools::matrix, larger matrices ublas, vectors of doubles should be ublas::vector. Most other things can be stored in std::vectors. 
+7. Positions should be tools::vec, 3x3 matrices tools::matrix, everything else is eigen.
 
 8. readability is more important the elegant design
 
