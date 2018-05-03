@@ -70,7 +70,7 @@ source ~/votca/bin/VOTCARC.csh
 # Dependencies
 The following packages should be installed (Ubuntu)
 ```
-cmake git g++ libexpat-dev libfftw3-dev libgsl-dev libboost-all-dev txt2tags libsqlite3-dev wget libhdf5-dev graphviz pkg-config psmisclibeigen3-dev libxc-dev libceres-dev
+cmake git g++ libexpat-dev libfftw3-dev libgsl-dev libboost-all-dev txt2tags libsqlite3-dev wget libhdf5-dev graphviz pkg-config psmisc libeigen3-dev libxc-dev libceres-dev
 ```
 
 # Compiling the manual
