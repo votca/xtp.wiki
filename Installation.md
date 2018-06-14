@@ -110,7 +110,7 @@ setenv FC       ifort
 setenv F90      ifort
 ```
 
-#Compiler options
+# Compiler options #
 
 the standard compiler Release build is -O3
 
