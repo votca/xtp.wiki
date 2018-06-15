@@ -117,6 +117,4 @@ the standard compiler Release build is `-O3`
 you can use for GCC: `-mtune=native -march=native`
 which should enable higher vectorization
 
-for ICC: `-xhost `and maybe `-ipo`
-is enough 
-do not use `-fast` or `-ofast` as it seriously screws up results
+for ICC: `-ofast` and maybe `-ipo`
