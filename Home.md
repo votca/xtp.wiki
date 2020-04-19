@@ -9,8 +9,3 @@ For other questions, we provide an email list:
 and a slack channel:
 
 [Slack](https://votca.slack.com/messages/C7XVBE9EG/?)
-
-At the moment we are also working on a manual:
-
-[Manual](http://doc.votca.org/xtp-manual.pdf)
-
